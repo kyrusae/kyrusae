@@ -1,26 +1,4 @@
 
-<h6 align="center">
-
-![profileviews](https://komarev.com/ghpvc/?username=kyrusae&style=PLASTIC&color=CF86A3&base=100&label=CUPS+OF+COFFEE) 
-
-<h6 align="center">
-
-
-<h6 align="center">
-
-<img src="https://files.catbox.moe/7bvsoh.jpg" width="500" />
-<h6 align="center">
-
-<p align="center"> <a href="https://rentry.co/genji">
-  <img src="https://files.catbox.moe/q508qd.png" width="100">
-</a>
-  </a>   <a href="https://irlluffy.straw.page">
-  <img src="https://files.catbox.moe/hi601h.png" width="100">
-</a>
-  </a>   <a href="https://anyalise.atabook.org">
-  <img src="https://files.catbox.moe/1uyx18.png" width="100">
-</a>
-  
 
  <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
